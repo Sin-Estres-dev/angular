@@ -497,10 +497,10 @@
     which "^5.0.0"
     yaml "2.7.0"
 
-"@angular/ssr@19.2.0-next.0":
-  version "19.2.0-next.0"
-  resolved "https://registry.yarnpkg.com/@angular/ssr/-/ssr-19.2.0-next.0.tgz#a914cf4d1c23b2b7be933d292fb8fa25536be08c"
-  integrity sha512-SwQrpyzPBddWGzqwa4rVHXObacoIKFrMLNIj13eFi6+eoRgDUdfigH51E27vydulDcNygrj1pZRLVHNRRpmacA==
+"@angular/ssr@19.2.21":
+  version "19.2.21"
+  resolved "https://registry.yarnpkg.com/@angular/ssr/-/ssr-19.2.21.tgz#7cea86d2013ffc60dc7cb4a04535cd08bbcf07a9"
+  integrity sha512-to3d4PZaufkUkWjlqM2cXQoYVNJUaUCYYw1g3b6ubCVHzSYZNCqXvreklMSKXwQoUhEHm2HOZ1h3WhcKEDiaag==
   dependencies:
     tslib "^2.3.0"
 
